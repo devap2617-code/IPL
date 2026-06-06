@@ -1,0 +1,33 @@
+🚀 IPL Website (React.js)
+
+A IPL website built using React.js, JavaScript, HTML, and CSS.
+
+✨ Features:
+
+* Modern UI Design
+* Responsive Layout
+* React Components
+* Smooth Animations
+
+▶ How to Run in VS Code:
+
+1. Download or clone this repository.
+
+2. Open the project folder in VS Code.
+
+3. Open the terminal.
+
+4. Install dependencies:
+   npm install
+
+5. Start the development server:
+   npm run dev
+
+   or (if using Create React App):
+   npm start
+
+6. Open the localhost URL shown in the terminal.
+
+💻 Created by CodingWithDeva
+
+⭐ Star this repository if you like the project!
